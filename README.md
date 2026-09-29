@@ -1,69 +1,25 @@
-Median iOS
-============
+# 💫 About Me:
+I'm currently working on<br>Cybersecurity projects, digital forensics labs, penetration testing, networking, and developing the Proof Car Android application.<br>I'm looking to collaborate on<br>Cybersecurity projects, CTFs, digital forensics, penetration testing, networking, and open-source security tools.<br>I'm looking for help with<br>Advanced cybersecurity projects, Android security, penetration testing, digital forensics, network security, and building practical security labs.<br>I'm currently learning<br>Cybersecurity, networking, CCNA, penetration testing, digital forensics, OS security, security architecture, incident response, OWASP Top 10, and ISO 27001.<br>Ask me about<br>Cybersecurity, Kali Linux, Nmap, Wireshark, Autopsy, FTK Imager, Volatility, networking, digital forensics, Android security, VMware labs, and cybersecurity tools.<br>Fun fact<br>I'm a cybersecurity student who enjoys turning theoretical security concepts into practical labs and real-world projects.
 
-This is the native iOS code used by https://median.co/
 
-It allows the creation of full-featured native apps from existing mobile-optimized websites.
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Sultan Alsofi ) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/5e_b5 ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sultan-alsofi-a3664b299) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@proofcar) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCNwUAF29n2g6UbFpf1ZCPdg) 
 
-How to use
-------------
+# 💻 Tech Stack:
+![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Perforce Helix](https://img.shields.io/badge/-PERFORCE%20HELIX-404040?style=for-the-badge&logo=Perforce&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=soltanalsofi-pixel&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=soltanalsofi-pixel&theme=gruvbox_light&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=soltanalsofi-pixel&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-This project uses [Tuist](https://tuist.io/) for project generation and dependency management.
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=soltanalsofi-pixel&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-### Prerequisites
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-Install Tuist:
-```bash
-curl -Ls https://install.tuist.io | bash
-```
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=soltanalsofi-pixel&limit=5&theme=onedark&combine_all_yearly_contributions=true)
 
-### Generate the Xcode Project
-
-```bash
-tuist generate
-```
-
-This will:
-- Generate `MedianIOS.xcworkspace` and `MedianIOS.xcodeproj`
-- Resolve Swift Package Manager dependencies
-- Configure targets and build settings
-
-### Build the Project
-
-After generation, open the workspace:
-```bash
-open MedianIOS.xcworkspace
-```
-
-Or build from the command line:
-```bash
-tuist build Median
-```
-
-### Additional Commands
-
-- `tuist clean` - Clean generated files
-- `tuist edit` - Edit Tuist manifests in Xcode
-- `tuist graph` - Visualize project dependencies
-
-For more details, see the [build documentation](https://median.co/docs/build-ios-from-source).
-
-### Troubleshooting
-
-#### Checksum mismatch error when resolving packages
-
-If `tuist generate` fails with an error like:
-
-```
-invalid registry source archive checksum '...', expected '...'
-```
-
-This is caused by a stale fingerprint entry in SPM's security store (separate from all other caches). It occurs when a package version is deleted and republished on the registry. Fix it by deleting the cached fingerprint for the affected package:
-
-```bash
-rm ~/.swiftpm/security/fingerprints/median.go-native-core.json
-```
-
-Then re-run `tuist generate`. SPM will re-trust the new checksum on first fetch.
-
-Licensing information available at https://median.co/license
+---
+[![](https://komarev.com/ghpvc/?username=soltanalsofi-pixel&icon=2&color=3)](https://visitcount.itsvg.in)
